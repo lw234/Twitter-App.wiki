@@ -3,7 +3,7 @@
 
 ### Example Methods contain in Api_test_Method.rb  
     #Add an item to a cart 
-def Add_item_to_cart 
+    def Add_item_to_cart 
 	click_link("carts")
 	sleep(3)
 	click_link("Add an item to a cart")
