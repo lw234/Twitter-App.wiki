@@ -16,3 +16,9 @@ To install command Line Tools, visit: https://developer.apple.com/downloads/inde
 2. Verify installation: ‘rvm list’
 3. If there’s an error, switch your shell to bash: ‘/bin/bash -- login’ then try again
 - Install Ruby 2.0.0: ‘rvm install 2.0.0’
+- Install Capybara and its dependencies: ‘gem install capybara’
+- Install RSpec and its dependencies: ‘gem install rspec’
+- Install Selenium-Webdriver: ‘gem install selenium-webdriver’
+- Download Chromedriver from http://chromedriver.storage.googleapis.com/index.html?path=2.6/  
+Choose chromedriver_mac32.zip  
+Download, Extract, then move it to /usr/local/bin
