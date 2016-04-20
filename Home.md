@@ -29,5 +29,10 @@ Download, Extract, then move it to /usr/local/bin
 
 ### To Execute the Script 
 1. Open up the Terminal  
-2. “cd ~/Desktop/selenium/capybara”    
-3. "rspec spec filename.rb 
+2. “cd ~/Desktop/selenium/capybara_poc”    
+3. "rspec spec/clerk/filename.rb 
+
+### To Execute PlayStation Script 
+1. Open up the Terminal 
+2. “cd ~/Desktop/selenium/capybara_poc/playstation” 
+3. "ruby filename.rb"
