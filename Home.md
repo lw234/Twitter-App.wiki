@@ -3,9 +3,9 @@
 ### Install to computer in order to run the test script 
 
 - Install Xcode - Command Line Tools for Mac if not already installed 
-  To install Xcode, visit: https://developer.apple.com/xcode/
+To install Xcode, visit: https://developer.apple.com/xcode/
 
 OR 
 
-- Install Sublime text - a code editor 
-  to install Sublime text, visit: https://www.sublimetext.com/
+- Install Sublime text - a code editor
+To install Sublime text, visit: https://www.sublimetext.com/
