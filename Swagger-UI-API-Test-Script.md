@@ -29,7 +29,7 @@
 	click_link("carts")
 
     end    
-    ###Add item to cart with invalid item id 
+###Add item to cart with invalid item id 
     def Add_item_to_cart_with_invalid_item_id
 	click_link("carts")
 	click_link("Add an item to a cart")
