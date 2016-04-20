@@ -24,5 +24,10 @@ Choose chromedriver_mac32.zip
 Download, Extract, then move it to /usr/local/bin
 
 ### Clone the Selenium project to Desktop 
-“cd ~/Deskop”
-“git clone https://github.com/rgenerator/selenium.git”
+“cd ~/Deskop”  
+“git clone https://github.com/rgenerator/.git”
+
+### To Execute the Script 
+1. Open up the Terminal  
+2. “cd ~/Desktop/selenium/capybara”    
+3. "rspec spec filename.rb 
