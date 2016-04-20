@@ -22,3 +22,7 @@ To install command Line Tools, visit: https://developer.apple.com/downloads/inde
 - Download Chromedriver from http://chromedriver.storage.googleapis.com/index.html?path=2.6/  
 Choose chromedriver_mac32.zip  
 Download, Extract, then move it to /usr/local/bin
+
+### Clone the Selenium project to Desktop 
+“cd ~/Deskop”
+“git clone https://github.com/rgenerator/selenium.git”
