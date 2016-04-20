@@ -7,5 +7,5 @@ To install Xcode, visit: https://developer.apple.com/xcode/
 
 OR 
 
-Install Sublime text - Text editor for code   
+- Install Sublime text - Text editor for code   
 To install Sublime text, visit: https://www.sublimetext.com/
