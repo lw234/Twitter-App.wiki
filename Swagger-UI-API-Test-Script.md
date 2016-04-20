@@ -1,5 +1,5 @@
 ## Swagger API Test Script 
-**Api_test_Method.rb** --> This ruby file contain all the method to run the test scenario in** Api_test.rb **
+**Api_test_Method.rb** --> This ruby file contain all the method to run the test scenario in **Api_test.rb**
 
 ### Example Methods contain in Api_test_Method.rb  
 ###Add an item to a cart 
