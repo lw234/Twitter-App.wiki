@@ -1,7 +1,6 @@
 ##Playstation Test Script for GB store 
-Method_for_gb.rb --> This ruby file contain the methods that use to run the test Script in Playstation_Script_for_gb.rb  
+Method_for_gb.rb --> This ruby file contain the methods that use to run the test Script in Playstation_Script_for_gb.rb
 ### Example Methods contain in Method_for_gb.rb  
-# Browse through carousel 
 	def browse_through_carousel 
 		for i in 0..5
 		elements = @driver.find_element(:class, "owl-next").click
